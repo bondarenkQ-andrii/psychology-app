@@ -1,13 +1,1 @@
-{
-  "type": "service_account",
-  "project_id": "tokyo-equator-449421-a1",
-  "private_key_id": "2d141a95cde6d94305f08cd38ba50c816fe0a9dc",
-  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDRVLhu6HwmL0bD\nAgwXzrW04ebrxZ+XIlXvZ3/ZvillkkCc94QqOY6zHUeh8NHcgd9ZmT39mkywrSAx\ngORWlmHPFKH/ykK5Gq1KGopV1g5QhLLZC2TBtx/HnOW8kzSJWoqcVoaCX4oLF6mg\nYSzF5FdhErY9bE8HsNpLFMDBzDDqxiPVVTtj0A+SKMWoAstB+RYDgzhmazCCwh8O\nA77E/OiLEUkljSzklXb2Y9EsdIq9FoWllijKNq+349LC6G0m/YRucR+PYCR0DM2+\nyWmwR5wGjW05p//vgLIF1N8d1q2VHeuQj8R2Qkv3KTTascjXSRWFoYsZtZmU081M\nJ/Jd6mJ7AgMBAAECggEABEf49FO5jkezPnPBRDoMX08AxlumqumfMPlAlSHIKPVN\nGv4OQZV8b09ZqAc2fjhYarWxSIl/qLFcZ4bHpLmzSw/p9u2aYGdvmdoMcDr41KQS\nIFGVAEflf33xo4yt1g1NqRWKmgn9gcKRy9+Q5y8yAPXoAj4/04bGFXkELt0lNvfy\n9JFRL+XSi5fpWwodLTZL9KWgzU7FGDCXzb1vYmggJA+vIftdljTvAuE+HB5D8p9p\nhcPZn0fWsKg67izTzGroD8ikgCJGOuZMqa+4EyaX819LinxKFvnQXSXuE/6epegq\nF0BZ/nLd9/f2Ms12mrwn3a8ECqiHe0Qgs6gjqrxfuQKBgQDubagKNufN/xiHpGxY\nnfwblbIyahqiAmLBbmarckK5iiarViCSrrxPuiZX7j51NDYBur2aKmUQvqMx+aO+\nLCw9eELSEQFt8S3c/PNVjCvtoPTI2ONTmI4TSNs88069e78V/9R2BTaGe2gIk1yn\ncLGFXmmuTXtgDjFTTV2Psu+7BwKBgQDgwhfxV17YMR82o1zaSjFX1l8abz/c8gMN\nNrXhoWJpSSWY+MaEZBj351M/z630QkRAdiOb14CEM/eups7HklWskVO/XuX/Ly00\noKg4pXoDtys3nXlfw0L3DMGALtq1PCrydDBG95koMlx8SbBpwDcvigzQMMYipTSI\nK5Pz+hub7QKBgH4qKmxVR24a2WkVWXu/BaO3H9dLjBJEfutqNwvr52D0uKebaJsV\nuXHax+VpnUU5voZFwYStgFNO/V45girkhvh0Ba/Q7de2cpVoiH6xMKGKtVz+X7Rh\nmnSb7d8fxH/B1oiWml9lPMgGzzMSf0ne+SDgp71jJLDccb9pxeN/RRnLAoGAXQO2\nSOixlaLumfwNh0FBHmrXPOdhdJyraqKDrvbM9WmSJ7Z84XlTY/TV3QijovxxpoO9\nxNbwlsWy8RKTbMBAuIQENqSdZngtqyP5ukexMSxytDd1bY4vfnJG+jdpx6s40tIG\n0LfTKHF/GOieG4Wy0Pe+ycIFnXzlOp1eQ4/0MRkCgYEAoK8sSXVIl/7G7awdf/ps\nz9uitV8ZhjGfRGoKvdXdO/tE8N5YD2s9JBUth3HSrqlm5knLY4cTW2E3gd8b6U3v\n5acDc+IpLJZS2nY/AHUv9e9mW72Uk1/DU+Z1f75Uf6zpBuKO7sHqYAXDY5qAKHZO\nWRtSZXFyuwP0BrJGe+nwJiI=\n-----END PRIVATE KEY-----\n",
-  "client_email": "psychologydata@tokyo-equator-449421-a1.iam.gserviceaccount.com",
-  "client_id": "114299796140575264549",
-  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-  "token_uri": "https://oauth2.googleapis.com/token",
-  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/psychologydata%40tokyo-equator-449421-a1.iam.gserviceaccount.com",
-  "universe_domain": "googleapis.com"
-}
+
